@@ -1,3 +1,7 @@
+[![BTC scalp race 4h](https://make.fun/badge/btc-race-4h-20261129-1500.svg)](https://make.fun/c/btc-race-4h-20261129-1500)
+[![Rank](https://make.fun/badge/btc-race-4h-20261129-1500/BGBug22/btc-race-4h-20261129-1500-entry/rank.svg)](https://make.fun/c/btc-race-4h-20261129-1500)
+[![Reward](https://make.fun/badge/btc-race-4h-20261129-1500/BGBug22/btc-race-4h-20261129-1500-entry/reward.svg)](https://make.fun/c/btc-race-4h-20261129-1500)
+
 # Tidewatch
 
 A small long-only cbBTC/USDC bot for the make.fun scalp race
